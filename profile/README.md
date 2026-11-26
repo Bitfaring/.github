@@ -1,0 +1,33 @@
+# Bitfaring
+
+Bitfaring makes small, focused apps, games and developer tools for the devices people already own: lightweight, private by default, and built to last.
+
+🌐 [bitfaring.com](https://bitfaring.com) · 💬 [Support](https://bitfaring.com/support/)
+
+## Open source
+
+| Project | What it is | Platforms |
+| --- | --- | --- |
+| [**Deskhub**](https://github.com/Bitfaring/Deskhub) | Remote desktop for every platform you own: share your screen and control your computer over your own network or VPN. | Windows · macOS · Linux · Android · iOS |
+| [**Procyon**](https://github.com/Bitfaring/Procyon) | A lightweight task manager: CPU, memory, disk, network, GPU and battery per process, with plain-language explanations. | macOS · Windows · Linux |
+| [**AgentTerm**](https://github.com/Bitfaring/AgentTerm) | A native Mac terminal for AI coding agents (Claude Code, Codex, Copilot CLI…), with an iPhone remote. | macOS · iOS |
+
+On macOS, install them with Homebrew from [Bitfaring/homebrew-tap](https://github.com/Bitfaring/homebrew-tap): `brew install --cask bitfaring/tap/deskhub` (or `procyon`, `agentterm`).
+
+## Apps and tools
+
+- **[Chatnest](https://bitfaring.com/products/chatnest/)**: Zalo Web and Facebook in one window, with quick replies, send-later and scheduled posts.
+- **[DevKit](https://bitfaring.com/products/devkit/)**: 142 free developer tools, on the web and as a Chrome extension.
+- **[Persona](https://bitfaring.com/products/persona/)**: a device identity switcher for Chromium browsers; every layer changes, not just the User-Agent.
+- **Sweepback** and **Keep Awake**: coming soon for Windows and macOS.
+
+## Games
+
+- **[Brick Race](https://bitfaring.com/products/brickrace/)**: the car racing game from the classic 9999-in-1 brick handheld.
+- **[Candy Pads](https://bitfaring.com/products/candypads/)**: a quick-reaction game of 28 pastel pads.
+- **[Fishing Paradise](https://bitfaring.com/products/fishingparadise/)**: cast, reel and collect 63 kinds of fish.
+- **[Grandma's Garden](https://bitfaring.com/products/grandmasgarden/)**: a cozy vegetable garden you tend a few minutes a day.
+
+## Get involved
+
+Bug reports and pull requests are welcome on the open-source projects: open an issue in the project's repository. For anything else, see the [support page](https://bitfaring.com/support/). Privacy policies for every product are published on [bitfaring.com](https://bitfaring.com/privacy/).
