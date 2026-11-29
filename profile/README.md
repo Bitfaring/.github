@@ -10,7 +10,7 @@ Bitfaring makes small, focused apps, games and developer tools for the devices p
 | --- | --- | --- |
 | [**Deskhub**](https://github.com/Bitfaring/Deskhub) | Remote desktop for every platform you own: share your screen and control your computer over your own network or VPN. | Windows · macOS · Linux · Android · iOS |
 | [**Procyon**](https://github.com/Bitfaring/Procyon) | A lightweight task manager: CPU, memory, disk, network, GPU and battery per process, with plain-language explanations. | macOS · Windows · Linux |
-| [**AgentTerm**](https://github.com/Bitfaring/AgentTerm) | A native Mac terminal for AI coding agents (Claude Code, Codex, Copilot CLI…), with an iPhone remote. | macOS · iOS |
+| [**AgentTerm**](https://github.com/Bitfaring/AgentTerm) | A native Mac terminal for AI coding agents (Claude Code, Codex, Copilot CLI…), with an iPhone remote ([App Store](https://apps.apple.com/us/app/agentterm-ai-coding-anywhere/id6833452372)). | macOS · iOS |
 
 On macOS, install them with Homebrew from [Bitfaring/homebrew-tap](https://github.com/Bitfaring/homebrew-tap): `brew install --cask bitfaring/tap/deskhub` (or `procyon`, `agentterm`).
 
@@ -27,6 +27,7 @@ On macOS, install them with Homebrew from [Bitfaring/homebrew-tap](https://githu
 - **[Candy Pads](https://bitfaring.com/products/candypads/)**: a quick-reaction game of 28 pastel pads.
 - **[Fishing Paradise](https://bitfaring.com/products/fishingparadise/)**: cast, reel and collect 63 kinds of fish.
 - **[Grandma's Garden](https://bitfaring.com/products/grandmasgarden/)**: a cozy vegetable garden you tend a few minutes a day.
+- **[Brick Blaster: Neon Shooter](https://bitfaring.com/products/brickblaster/)**: steer a jet through waves of glowing bricks, with a boss every fifth wave. Coming soon.
 
 ## Get involved
 
