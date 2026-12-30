@@ -19,7 +19,6 @@ virtual-device-mcp is on [npm](https://www.npmjs.com/package/virtual-device-mcp)
 
 ## Apps and tools
 
-- **[Chatnest](https://bitfaring.com/products/chatnest/)**: Zalo Web and Facebook in one window, with quick replies, send-later and scheduled posts.
 - **[DevKit](https://bitfaring.com/products/devkit/)**: 142 free developer tools, on the web and as a Chrome extension.
 - **[Persona](https://bitfaring.com/products/persona/)**: a device identity switcher for Chromium browsers; every layer changes, not just the User-Agent.
 - **Sweepback** and **Keep Awake**: coming soon for Windows and macOS.
